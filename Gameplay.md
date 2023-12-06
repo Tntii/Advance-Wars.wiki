@@ -121,6 +121,92 @@ mobilité _(écrit niv col)_: 0
 Rayon de déplacement: 3
 
 
+# Les Bâtiments:
+
+## Généralité
+
+Les bâtiment peuvent **être capturé** par un [soldat](https://github.com/Tntii/Advance-Wars/wiki/Gameplay#soldat) ou un [soldat lourd](https://github.com/Tntii/Advance-Wars/wiki/Gameplay#soldat-lourd).
+Chaque troupe positionné sur un bâtiment régénère automatiquement **1/4 de sa vie** à **chaque tour**.
+
+## QG
+![image](https://github.com/Tntii/Advance-Wars/assets/108618371/4adb43af-9d5e-49a5-8e6f-5f06c1b8a4da)
+
+
+Il faut 3 tours pour capturer ce bâtiment.
+
+Si ce bâtiment est capturé la partie est perdue.
+
+
+## Ville
+![image](https://github.com/Tntii/Advance-Wars/assets/108618371/e78f39f3-b88b-47bb-b0ee-d0a96850a79b)
+
+
+Il faut 2 tours pour capturer ce bâtiment.
+
+
+## Les différents terrains
+
+### Généralité
+Chaque type de terrain a un niveau entre 0 et 5, à 0 toute les troupes peuvent le traverser, à 5 aucune troupe ne peut le traverser.
+Pour qu'une troupe puisse traverser un terrain il faut que sa stat de mobilité soit supérieur ou égale au niveau du terrain
+
+### Terrain de niveau 0:
+
+![image](https://github.com/Tntii/Advance-Wars/assets/108618371/f1d5ac71-a20b-4fca-9072-068d22160c34)
+
+**Troupe pouvant traverser**:
+* [Soldat](https://github.com/Tntii/Advance-Wars/wiki/Gameplay#soldat)
+* [Soldat Lourd](https://github.com/Tntii/Advance-Wars/wiki/Gameplay#soldat-lourd)
+* [Jeep](https://github.com/Tntii/Advance-Wars/wiki/Gameplay#jeep)
+* [Tank](https://github.com/Tntii/Advance-Wars/wiki/Gameplay#tank)
+* [Méga tank](https://github.com/Tntii/Advance-Wars/wiki/Gameplay#méga-tank)
+* [Mortier](https://github.com/Tntii/Advance-Wars/wiki/Gameplay#mortier)
+
+### Terrain de niveau 1:
+
+![image](https://github.com/Tntii/Advance-Wars/assets/108618371/60c9972c-3bf7-4df0-b3ca-e28c8b01b336)
+
+**Troupe pouvant traverser**:
+* [Soldat](https://github.com/Tntii/Advance-Wars/wiki/Gameplay#soldat)
+* [Soldat Lourd](https://github.com/Tntii/Advance-Wars/wiki/Gameplay#soldat-lourd)
+* [Jeep](https://github.com/Tntii/Advance-Wars/wiki/Gameplay#jeep)
+* [Tank](https://github.com/Tntii/Advance-Wars/wiki/Gameplay#tank)
+
+
+### Terrain de niveau 2:
+
+![image](https://github.com/Tntii/Advance-Wars/assets/108618371/b5065964-beec-4670-8fdf-c18790dd0a9f)
+
+**Troupe pouvant traverser**:
+* [Soldat](https://github.com/Tntii/Advance-Wars/wiki/Gameplay#soldat)
+* [Soldat Lourd](https://github.com/Tntii/Advance-Wars/wiki/Gameplay#soldat-lourd)
+* [Jeep](https://github.com/Tntii/Advance-Wars/wiki/Gameplay#jeep)
+
+### Terrain de niveau 3:
+
+![image](https://github.com/Tntii/Advance-Wars/assets/108618371/4f6d137b-c474-46cf-bbcf-a3311ffffb7e)
+![image](https://github.com/Tntii/Advance-Wars/assets/108618371/8332ef06-ddfa-4cf6-9247-221859845d2c)
+
+
+**Troupe pouvant traverser**:
+* [Soldat](https://github.com/Tntii/Advance-Wars/wiki/Gameplay#soldat)
+* [Soldat Lourd](https://github.com/Tntii/Advance-Wars/wiki/Gameplay#soldat-lourd)
+
+
+### Terrain de niveau 4:
+
+![image](https://github.com/Tntii/Advance-Wars/assets/108618371/1204deb7-e659-40da-a0a0-12e60b9e7f07)
+
+**Troupe pouvant traverser**:
+* [Soldat](https://github.com/Tntii/Advance-Wars/wiki/Gameplay#soldat)
+
+
+### Terrain de niveau 5:
+
+![image](https://github.com/Tntii/Advance-Wars/assets/108618371/74019e60-fc64-480f-891a-c936d2276d97)
+
+**Troupe pouvant traverser**:
+_Aucune_
 
 
 
