@@ -1,1 +1,1 @@
-#Welcome to the Advance-Wars wiki!
+# Welcome to the Advance-Wars wiki
