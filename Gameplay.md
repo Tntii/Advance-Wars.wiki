@@ -1,6 +1,8 @@
-Table de matières:
+Table des matières:
 * [Généralite](https://github.com/Tntii/Advance-Wars/wiki/Gameplay#généralité)
 * [Les Troupes](https://github.com/Tntii/Advance-Wars/wiki/Gameplay#les-troupes)
+* [Les Bâtiments](https://github.com/Tntii/Advance-Wars/wiki/Gameplay#les-bâtiments)
+* [Les Terrains](https://github.com/Tntii/Advance-Wars/wiki/Gameplay#les-terrains)
 
 # Généralité
 
@@ -144,7 +146,7 @@ Si ce bâtiment est capturé la partie est perdue.
 Il faut 2 tours pour capturer ce bâtiment.
 
 
-## Les différents terrains
+## Les terrains
 
 ### Généralité
 Chaque type de terrain a un niveau entre 0 et 5, à 0 toute les troupes peuvent le traverser, à 5 aucune troupe ne peut le traverser.
@@ -163,8 +165,8 @@ Pour qu'une troupe puisse traverser un terrain il faut que sa stat de mobilité 
 * [Mortier](https://github.com/Tntii/Advance-Wars/wiki/Gameplay#mortier)
 
 ### Terrain de niveau 1:
+![image](https://github.com/Tntii/Advance-Wars/assets/108618371/b5065964-beec-4670-8fdf-c18790dd0a9f)
 
-![image](https://github.com/Tntii/Advance-Wars/assets/108618371/60c9972c-3bf7-4df0-b3ca-e28c8b01b336)
 
 **Troupe pouvant traverser**:
 * [Soldat](https://github.com/Tntii/Advance-Wars/wiki/Gameplay#soldat)
@@ -175,7 +177,8 @@ Pour qu'une troupe puisse traverser un terrain il faut que sa stat de mobilité 
 
 ### Terrain de niveau 2:
 
-![image](https://github.com/Tntii/Advance-Wars/assets/108618371/b5065964-beec-4670-8fdf-c18790dd0a9f)
+![image](https://github.com/Tntii/Advance-Wars/assets/108618371/4f6d137b-c474-46cf-bbcf-a3311ffffb7e)
+![image](https://github.com/Tntii/Advance-Wars/assets/108618371/8332ef06-ddfa-4cf6-9247-221859845d2c)
 
 **Troupe pouvant traverser**:
 * [Soldat](https://github.com/Tntii/Advance-Wars/wiki/Gameplay#soldat)
@@ -183,9 +186,8 @@ Pour qu'une troupe puisse traverser un terrain il faut que sa stat de mobilité 
 * [Jeep](https://github.com/Tntii/Advance-Wars/wiki/Gameplay#jeep)
 
 ### Terrain de niveau 3:
+![image](https://github.com/Tntii/Advance-Wars/assets/108618371/60c9972c-3bf7-4df0-b3ca-e28c8b01b336)
 
-![image](https://github.com/Tntii/Advance-Wars/assets/108618371/4f6d137b-c474-46cf-bbcf-a3311ffffb7e)
-![image](https://github.com/Tntii/Advance-Wars/assets/108618371/8332ef06-ddfa-4cf6-9247-221859845d2c)
 
 
 **Troupe pouvant traverser**:
