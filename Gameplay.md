@@ -12,10 +12,10 @@ Il y a 3 manières de gagner: Soit l'un des deux joueurs abandonne la partie, so
 
 Liste des troupes:
 * [Soldat](https://github.com/Tntii/Advance-Wars/wiki/Gameplay#soldat)
-* [Soldat Lourd](https://github.com/Tntii/Advance-Wars/wiki/Gameplay#soldat_lourd)
+* [Soldat Lourd](https://github.com/Tntii/Advance-Wars/wiki/Gameplay#soldat-lourd)
 * [Jeep](https://github.com/Tntii/Advance-Wars/wiki/Gameplay#jeep)
 * [Tank](https://github.com/Tntii/Advance-Wars/wiki/Gameplay#tank)
-* [Méga tank](https://github.com/Tntii/Advance-Wars/wiki/Gameplay#mega_tank)
+* [Méga tank](https://github.com/Tntii/Advance-Wars/wiki/Gameplay#méga-tank)
 * [Mortier](https://github.com/Tntii/Advance-Wars/wiki/Gameplay#mortier)
 
 ## Soldat
