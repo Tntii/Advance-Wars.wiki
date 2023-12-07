@@ -5,3 +5,4 @@ Ce projet est un jeu réalisé avec python et [Pyxel](https://github.com/kitao/p
 
 ## Documentation:
 * [Gameplay](https://github.com/Tntii/Advance-Wars/wiki/Gameplay)
+* [Gameplay](https://github.com/Tntii/Advance-Wars/wiki/Les-controles)
