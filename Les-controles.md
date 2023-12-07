@@ -12,4 +12,16 @@ Sur une map suffisamment grande comme The Bridge, vous pouvez déplacer la camer
 Vous pouvez sélectionner une troupe en cliquant dessus. Si cette troupe est la votre, vous pouvez la déplacer en cliquant sur une des cases colorées alentours. Vous pouvez annuler votre déplacement en cliquant sur "Annuler". Rester sur cette case avec "Attendre". Si un ennemi est dans ta porté tu peux l'attaquer en cliquant sur "Attaquer" puis sur la troupe à attaquer (symbolisé par une cible rouge). Enfin vous pouvez capturé un bâtiment avec une unité qui en est capable, si vous êtes sur le bâtiments. **Attention: il faut cliquer sur capturé à chaque tour**
 
 
-# 
+# Fin du tour
+
+Lorsque le premier joueur a fini de jouer il doit faire **clique droit** puis cliquer sur **"Finir"**. C'est dorénavant au jouer suivant de jouer
+
+# Cacher les stats
+
+Les menus/stats en jeux peuvent gêner à la bonne vision de la map. C'est pour cela qu'une touche permet de cacher les menus qu'and est elle est appuyé et **reste appuyé**:
+
+Touche par défaut: h
+
+# Paramétrage
+
+Toute les touches clavier peuvent être modifier dans les paramètres
