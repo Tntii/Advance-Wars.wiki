@@ -125,6 +125,11 @@ Rayon de déplacement: 3
 
 # Les Bâtiments:
 
+* [Généralité](https://github.com/Tntii/Advance-Wars/wiki/Gameplay#g%C3%A9n%C3%A9ralit%C3%A9-1)
+* [QG](https://github.com/Tntii/Advance-Wars/wiki/Gameplay#QG)
+* [Ville](https://github.com/Tntii/Advance-Wars/wiki/Gameplay#ville)
+
+
 ## Généralité
 
 Les bâtiment peuvent **être capturé** par un [soldat](https://github.com/Tntii/Advance-Wars/wiki/Gameplay#soldat) ou un [soldat lourd](https://github.com/Tntii/Advance-Wars/wiki/Gameplay#soldat-lourd).
