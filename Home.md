@@ -8,3 +8,4 @@ Jeu créé par Bruno et Téo.K
 ## Documentation:
 * [Gameplay](https://github.com/Tntii/Advance-Wars/wiki/Gameplay)
 * [Les controles](https://github.com/Tntii/Advance-Wars/wiki/Les-controles)
+* [Installer et Lancer le jeu](https://github.com/Tntii/Advance-Wars/wiki/Installer et Lancer le jeu)
