@@ -1,9 +1,9 @@
 Table des matières:
 
-* [Déplacemnt de la camera](https://github.com/Tntii/Advance-Wars/wiki/Les-controles#d%C3%A9placement-de-la-camera)
+* [Déplacement de la camera](https://github.com/Tntii/Advance-Wars/wiki/Les-controles#d%C3%A9placement-de-la-camera)
 * [Fin du tour](https://github.com/Tntii/Advance-Wars/wiki/Les-controles#d%C3%A9fin-du-tour)
 * [Cacher les stats](https://github.com/Tntii/Advance-Wars/wiki/Les-controles#d%C3%A9cacher-les-stats)
-* [Paramétrage](https://github.com/Tntii/Advance-Wars/wiki/Les-controles#d%C3%A9paramétrage)
+* [Paramétrage](https://github.com/Tntii/Advance-Wars/wiki/Les-controles#paramétrage)
 
 # Déplacement de la camera
 
