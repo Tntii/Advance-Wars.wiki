@@ -150,11 +150,11 @@ Il faut 2 tours pour capturer ce bâtiment.
 
 * [Généralité](https://github.com/Tntii/Advance-Wars/wiki/Gameplay#g%C3%A9n%C3%A9ralit%C3%A9-2)
 * [Terrain de niveau 0](https://github.com/Tntii/Advance-Wars/wiki/Gameplay#terrain-de-niveau-0)
-* [Terrain de niveau 0](https://github.com/Tntii/Advance-Wars/wiki/Gameplay#terrain-de-niveau-1)
-* [Terrain de niveau 0](https://github.com/Tntii/Advance-Wars/wiki/Gameplay#terrain-de-niveau-2)
-* [Terrain de niveau 0](https://github.com/Tntii/Advance-Wars/wiki/Gameplay#terrain-de-niveau-3)
-* [Terrain de niveau 0](https://github.com/Tntii/Advance-Wars/wiki/Gameplay#terrain-de-niveau-4)
-* [Terrain de niveau 0](https://github.com/Tntii/Advance-Wars/wiki/Gameplay#terrain-de-niveau-5)
+* [Terrain de niveau 1](https://github.com/Tntii/Advance-Wars/wiki/Gameplay#terrain-de-niveau-1)
+* [Terrain de niveau 2](https://github.com/Tntii/Advance-Wars/wiki/Gameplay#terrain-de-niveau-2)
+* [Terrain de niveau 3](https://github.com/Tntii/Advance-Wars/wiki/Gameplay#terrain-de-niveau-3)
+* [Terrain de niveau 4](https://github.com/Tntii/Advance-Wars/wiki/Gameplay#terrain-de-niveau-4)
+* [Terrain de niveau 5](https://github.com/Tntii/Advance-Wars/wiki/Gameplay#terrain-de-niveau-5)
 
 
 ### Généralité
